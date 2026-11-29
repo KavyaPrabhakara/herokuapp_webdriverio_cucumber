@@ -11,6 +11,10 @@ class FileUploadPage extends Page {
     await super.open('/upload');
   }
 
+  async open() {
+    await super.open('/upload');
+  }
+
   async uploadFile(fileName) {
     const filePath = path.join(process.cwd(), 'fileUpload', fileName);
     const remoteFilePath = await browser.uploadFile(filePath);
