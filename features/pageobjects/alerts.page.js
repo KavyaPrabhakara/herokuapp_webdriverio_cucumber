@@ -11,6 +11,10 @@ class AlertsPage extends Page {
     await super.open('/javascript_alerts');
   }
 
+  async close() {
+    await super.open('/javascript_alerts');
+  }
+
   // Store alert text to use later
   _alertText = null;
 
